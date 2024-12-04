@@ -1,72 +1,4 @@
 
-<!DOCTYPE html>
-<html lang="es">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Introducción a la Contabilidad</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            padding: 0;
-            line-height: 1.6;
-            background-color: #f4f4f9;
-            color: #333;
-        }
-        header {
-            background: #35495e;
-            color: white;
-            padding: 10px 20px;
-            text-align: center;
-        }
-        nav {
-            background: #2c3e50;
-            color: white;
-            padding: 10px;
-            text-align: center;
-        }
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin: 0 15px;
-        }
-        nav a:hover {
-            text-decoration: underline;
-        }
-        section {
-            max-width: 800px;
-            margin: 20px auto;
-            padding: 20px;
-            background: white;
-            border-radius: 5px;
-            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
-        }
-        section img {
-            max-width: 100%;
-            height: auto;
-            display: block;
-            margin: 10px auto;
-            border-radius: 5px;
-        }
-        footer {
-            background: #2c3e50;
-            color: white;
-            text-align: center;
-            padding: 10px 0;
-            position: fixed;
-            width: 100%;
-            bottom: 0;
-        }
-        h1, h2, h3 {
-            color: #35495e;
-        }
-        ul {
-            list-style-type: disc;
-            margin: 10px 0;
-            padding-left: 20px;
-        }
-    </style>
 </head>
 <body>
 
@@ -89,7 +21,7 @@
     <p>
         La contabilidad es una disciplina que se encarga de registrar, clasificar y resumir las operaciones económicas de una entidad, con el propósito de generar información financiera que sirva para la toma de decisiones.
     </p>
-    <img src="https://via.placeholder.com/800x400?text=Contabilidad" alt="Imagen de contabilidad">
+    <img src= "https://pin.it/71m8GS4JM" alt="Imagen de contabilidad">
 </section>
 
 <section id="fines-fundamentales">
