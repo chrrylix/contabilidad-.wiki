@@ -32,7 +32,7 @@
         <li>Controlar los recursos económicos de una organización.</li>
         <li>Registrar de manera ordenada y sistemática las operaciones financieras.</li>
     </ul>
-    <img src="https://via.placeholder.com/800x400?text=Fines+de+la+Contabilidad" alt="Imagen de fines fundamentales">
+    <img src="https://pin.it/5B0siqOuc" alt="Imagen de fines fundamentales">
 </section>
 
 <section id="articulos-impuestos">
