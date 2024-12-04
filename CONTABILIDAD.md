@@ -19,7 +19,11 @@
 <section id="que-es-contabilidad">
     <h2>¿Qué es Contabilidad?</h2>
     <p>
-        La contabilidad es una disciplina que se encarga de registrar, clasificar y resumir las operaciones económicas de una entidad, con el propósito de generar información financiera que sirva para la toma de decisiones.
+        La contabilidad es una disciplina esencial para la gestión y el control de los recursos económicos de cualquier organización o individuo. Se define como el sistema que permite registrar, clasificar, resumir e interpretar las transacciones financieras, con el propósito de generar información útil para la toma de decisiones.
+
+Orígenes y evolución
+
+La contabilidad tiene raíces históricas profundas, remontándose a civilizaciones antiguas como Mesopotamia y Egipto, donde ya se llevaban registros de bienes y tributos.
     </p>
     <img src= "https://pin.it/71m8GS4JM" alt="Imagen de contabilidad">
 </section>
@@ -91,7 +95,7 @@
 </section>
 
 <footer>
-    <p>Creado por [Valeria Lizeth Rondon Gamarra] | Todos los derechos reservados 2024</p>
+    <p_>Creado por la alumna Valeria Lizeth Rondon Gamarra del área de contabilidad 1er semestre_</p>
 </footer>
 
 </body>
