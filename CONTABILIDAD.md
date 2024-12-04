@@ -78,8 +78,7 @@ Ayuda a proyectar escenarios futuros, analizar tendencias y definir estrategias 
 <section id="padre-contabilidad">
     <h2>¿Quién es el Padre de la Contabilidad?</h2>
     <p>
-        El padre de la contabilidad es Luca Pacioli (1445-1517), un matemático italiano que en 1494 introdujo el concepto de la partida doble en su libro 
-        <em>"Summa de Arithmetica, Geometria, Proportioni et Proportionalità"</em>.
+        Luca Pacioli, fraile franciscano italiano del Renacimiento, es considerado el "padre de la contabilidad" por su contribución fundamental al sistema moderno de partida doble. En su obra Summa de Arithmetica (1494), presentó el principio de que cada transacción debe registrarse en dos cuentas: una de cargo y otra de abono, asegurando el equilibrio financiero. Su trabajo organizó y sistematizó las bases de la contabilidad moderna, que sigue vigente hoy en día. ¡Su legado perdura más de 500 años!
     </p>
     <img src="https://pin.it/4fVLcE3vx" alt="Imagen de Luca Pacioli">
 </section>
@@ -87,14 +86,35 @@ Ayuda a proyectar escenarios futuros, analizar tendencias y definir estrategias 
 <section id="partida-doble">
     <h2>¿Qué es la Partida Doble?</h2>
     <p>
-        La partida doble es un sistema contable en el que cada transacción afecta al menos dos cuentas. Esto asegura que el total de débitos sea igual al total de créditos.
+        La partida doble es un principio fundamental de la contabilidad que establece que cada transacción financiera afecta al menos a dos cuentas: una que debe (cargo) y otra que haber (abono), manteniendo siempre el equilibrio en la ecuación contable. Es la base del sistema contable moderno y garantiza que las cuentas siempre estén balanceadas.
+
+Principio Básico:
+
+La ecuación fundamental de la contabilidad es:
+
+Activo = Pasivo + Capital
+
+Esto significa que cada vez que una entidad realiza una operación, debe registrarla de manera que ambos lados de esta ecuación se mantengan en equilibrio.
     </p>
     <p><strong>Ejemplo:</strong></p>
-    <p>Si se compra maquinaria por $10,000 en efectivo:</p>
+    <p>Supongamos que una empresa compra un equipo por $1,000 en efectivo:
+
+Activo: Aumenta la cuenta de equipo en $1,000 (se debe).
+
+Activo: Disminuye la cuenta de efectivo en $1,000 (se abona).
+
+
+De esta manera, se asegura que la ecuación siempre esté balanceada: el aumento en los activos (equipo) se compensa con la disminución en el efectivo.
+Importancia:
+
+La partida doble permite:
+
+Control y precisión en el registro de las transacciones.
+
+Evitar errores al mantener un equilibrio en las cuentas.
+
+Generar estados financieros confiables, como el balance general y el estado de resultados, donde se reflejan los activos, pasivos y el capital de la empresa.</p>
     <ul>
-        <li><strong>Débito:</strong> $10,000 a la cuenta de Maquinaria.</li>
-        <li><strong>Crédito:</strong> $10,000 a la cuenta de Caja.</li>
-    </ul>
     <img src="https://pin.it/2nmOaqnaP" alt="Imagen de partida doble">
 </section>
 
