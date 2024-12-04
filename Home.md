@@ -1,4 +1,4 @@
-Welcome to the contabilidad- wiki!
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
