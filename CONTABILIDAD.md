@@ -23,7 +23,7 @@
 
 _**Orígenes y evolución**_ 
 
-### La contabilidad tiene raíces históricas profundas, remontándose a civilizaciones antiguas como Mesopotamia y Egipto, donde ya se llevaban registros de bienes y tributos.
+La contabilidad tiene raíces históricas profundas, remontándose a civilizaciones antiguas como Mesopotamia y Egipto, donde ya se llevaban registros de bienes y tributos.
     </p>
     <img src= "https://pin.it/71m8GS4JM" alt="Imagen de contabilidad">
 </section>
@@ -31,10 +31,24 @@ _**Orígenes y evolución**_
 <section id="fines-fundamentales">
     <h2>Fines Fundamentales de la Contabilidad</h2>
     <ul>
-        <li>Proporcionar información útil para la toma de decisiones financieras.</li>
-        <li>Permitir el cumplimiento de obligaciones fiscales.</li>
-        <li>Controlar los recursos económicos de una organización.</li>
-        <li>Registrar de manera ordenada y sistemática las operaciones financieras.</li>
+        <li>1. Proveer información para la toma de decisiones:
+La contabilidad ofrece datos claros y organizados, esenciales para evaluar la situación económica y planificar estrategias financieras.
+
+
+2. Cumplir con obligaciones fiscales:
+Registra ingresos, gastos y deducciones para calcular impuestos y garantizar el cumplimiento de las leyes fiscales vigentes.
+
+
+3. Controlar los recursos económicos:
+Permite supervisar los activos, pasivos e ingresos de una entidad, evitando pérdidas y optimizando el uso de los recursos.
+
+
+4. Registrar operaciones de manera ordenada:
+Lleva un registro sistemático de todas las transacciones, facilitando auditorías y análisis financieros.
+
+
+5. Facilitar la planeación financiera:
+Ayuda a proyectar escenarios futuros, analizar tendencias y definir estrategias económicas.</li>
     </ul>
     <img src="https://pin.it/5B0siqOuc" alt="Imagen de fines fundamentales">
 </section>
