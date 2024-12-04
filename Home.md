@@ -43,7 +43,7 @@
         <li><strong>Ley del Impuesto sobre la Renta (LISR):</strong> Artículo 9 y Artículo 96.</li>
         <li><strong>Ley del IVA:</strong> Artículo 1.</li>
     </ul>
-    <img src="https://via.placeholder.com/800x400?text=Impuestos+en+México" alt="Imagen sobre impuestos">
+    <img src="https://pin.it/1lsZnfy0Y" alt="Imagen sobre impuestos">
 </section>
 
 <section id="articulos-contabilidad">
@@ -54,7 +54,7 @@
         <li><strong>Ley del Impuesto sobre la Renta (LISR):</strong> Artículo 76.</li>
     </ul>
     <p>Estos artículos establecen los lineamientos para registrar, organizar y conservar los documentos contables.</p>
-    <img src="https://via.placeholder.com/800x400?text=Contabilidad+Obligatoria" alt="Imagen de contabilidad obligatoria">
+    <img src="https://pin.it/2uoQdzfnB" alt="Imagen de contabilidad obligatoria">
 </section>
 
 <section id="padre-contabilidad">
@@ -63,7 +63,7 @@
         El padre de la contabilidad es Luca Pacioli (1445-1517), un matemático italiano que en 1494 introdujo el concepto de la partida doble en su libro 
         <em>"Summa de Arithmetica, Geometria, Proportioni et Proportionalità"</em>.
     </p>
-    <img src="https://via.placeholder.com/800x400?text=Luca+Pacioli" alt="Imagen de Luca Pacioli">
+    <img src="https://pin.it/4fVLcE3vx" alt="Imagen de Luca Pacioli">
 </section>
 
 <section id="partida-doble">
@@ -77,7 +77,7 @@
         <li><strong>Débito:</strong> $10,000 a la cuenta de Maquinaria.</li>
         <li><strong>Crédito:</strong> $10,000 a la cuenta de Caja.</li>
     </ul>
-    <img src="https://via.placeholder.com/800x400?text=Partida+Doble" alt="Imagen de partida doble">
+    <img src="https://pin.it/2nmOaqnaP" alt="Imagen de partida doble">
 </section>
 
 <section id="referencias">
